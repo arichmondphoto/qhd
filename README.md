@@ -10,8 +10,34 @@ The packs are attached to this repository's Releases. They need the original Qua
 
 ## Installing
 
-Put the `.pk3` files in your Quake `id1` folder, next to `pak0.pak` and `pak1.pak`, and run our FTEQW
-build. Then choose **Modern FPS** in the particle menu (Options → Video Options → Particles Options).
+You need our FTEQW build and the original Quake game data (`pak0.pak` and `pak1.pak` in your `id1` folder).
+
+### From the Updates menu (recommended)
+
+Our FTEQW build lists these packs in its Updates menu and downloads them for you.
+
+1. Start the game and choose **Updates** from the main menu (or type `menu_download` in the console).
+2. The first time, the game asks two questions:
+   - **"Query updates list?"** Choose **Okay**.
+   - **"Enable QHD packs from github.com/arichmondphoto/qhd"** Choose **Enable**.
+3. Open the **QHD** and **Community** groups, and select each pack you want, so it's marked for
+   installing. Selecting it again unmarks it. **QHD Normal Maps** also marks **QHD Textures**, which it
+   needs.
+4. Choose **Apply**, check the list of changes, and confirm. The packs download into your `id1` folder;
+   `qhd_textures` and `qhd_normals` are large (about 360 MB and 750 MB), so they take a while.
+
+When a new release comes out, open **Updates** and choose **Mark Updates**, then **Apply**. To remove a pack,
+select it again in the menu and apply.
+
+### By hand
+
+Download the `.pk3` files from this repository's Releases and put them in your Quake `id1` folder, next to
+`pak0.pak` and `pak1.pak`.
+
+### Then
+
+To use the Modern FPS particle style, choose **Modern FPS** in the particle menu (Options → Video Options →
+Particles Options).
 
 ## The packs
 
