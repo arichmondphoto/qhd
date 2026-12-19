@@ -9,7 +9,7 @@ The packs are attached to this repository's Releases. They need the original Qua
 ## Installing
 
 Put the `.pk3` files in your Quake `id1` folder, next to `pak0.pak` and `pak1.pak`, and run our FTEQW
-build. Then choose **Modern FPS** in the particle menu (Options → Effects → Particles).
+build. Then choose **Modern FPS** in the particle menu (Options → Video Options → Particles Options).
 
 ## The packs
 
