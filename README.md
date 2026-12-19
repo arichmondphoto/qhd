@@ -6,6 +6,8 @@ Faithful high-definition packs for Quake, made for our FTEQW fork:
 The packs are attached to this repository's Releases. They need the original Quake game data
 (`id1/pak0.pak` and `pak1.pak`), which is not included.
 
+<img width="1280" height="802" alt="qhd-before-after-1280" src="https://github.com/user-attachments/assets/6f1a9edd-8763-421c-87a2-35bc1468e893" />
+
 ## Installing
 
 Put the `.pk3` files in your Quake `id1` folder, next to `pak0.pak` and `pak1.pak`, and run our FTEQW
