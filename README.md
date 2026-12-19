@@ -1,0 +1,73 @@
+# QHD for FTEQW
+
+Faithful high-definition packs for Quake, made for our FTEQW fork:
+**https://github.com/arichmondphoto/fteqw**
+
+The packs are attached to this repository's Releases. They need the original Quake game data
+(`id1/pak0.pak` and `pak1.pak`), which is not included.
+
+## Installing
+
+Put the `.pk3` files in your Quake `id1` folder, next to `pak0.pak` and `pak1.pak`, and run our FTEQW
+build. Then choose **Modern FPS** in the particle menu (Options → Effects → Particles).
+
+## The packs
+
+### Made by us
+
+| Pack | What it is |
+|---|---|
+| `qhd_textures.pk3` | High-resolution remakes of Quake's map textures. |
+| `qhd_normals.pk3` | Normal and gloss maps for those textures, for per-pixel lighting. |
+| `qhd_models.pk3` | Redesigned high-resolution skins for the player, monsters, weapons and items. |
+| `qhd_particles.pk3` | **Modern FPS**, a particle style: modern explosions, impacts, smoke and lightning, with dark Quake 3-style wall marks and blood matched to the gibs. |
+| `qhd_entities.pk3` | Entity files for the id1 maps, based on the Quake 25th-anniversary remaster, including its volumetric fog. It also has entity files for the remaster's extra maps (*The Edge*, *Acrophobia*, *Base 32*, *Death 32*); those maps aren't included, and the files only apply if you have them. |
+
+#### How they were made
+
+The textures and skins were remade with AI image models from the originals, then finished and checked
+with our own tools. Throughout, efforts were made to retain Quake's original colour palette and the
+features of each original texture (shapes, patterns, wear and lighting cues), so the game keeps its
+original look at a higher resolution. The normal and gloss maps were generated from the remade textures.
+
+The particle effects are drawn procedurally by our own tools, apart from the particle sheet described
+under Credits below.
+
+### From others
+
+| Pack | What it is |
+|---|---|
+| `qrp_hud_menus.pk3` | High-resolution HUD, menu and console-font graphics from the Quake Revitalization Project. |
+| `vispatches.pk3` | Visibility data for the id1 maps, so water surfaces can be drawn transparent. |
+| `dm_maps.pk3` | Five classic community deathmatch maps. |
+
+## Licence for our packs
+
+`qhd_textures.pk3`, `qhd_normals.pk3`, `qhd_models.pk3`, `qhd_particles.pk3` and `qhd_entities.pk3` are
+licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+you may share and adapt them for any purpose, as long as you give credit. The exception is the particle sheet
+inside `qhd_particles.pk3`, which is GPL-3.0-or-later (see below). The packs from others keep their own terms.
+
+## Credits and licences
+
+**Quake** is a trademark of id Software. These are fan-made packs, not affiliated with or endorsed by
+id Software, Bethesda or Nightdive Studios.
+
+- **Quake Revitalization Project (QRP)**, http://qrp.quakeone.com (also http://facelift.quakedev.com) —
+  HUD, menu and font graphics in `qrp_hud_menus.pk3`, from QRP's item textures v0.73 (2010): textures by
+  Moon[Drunk], HUD faces by PrimeviL. QRP's readme is included in the pack. The QRP textures are copyright
+  their respective authors and, collectively, the project, and are free to use in any project on the
+  condition that it credits the Quake Revitalization Project and its URL.
+- **Deathmatch maps** (`dm_maps.pk3`), each with its author's readme included unmodified:
+  - *Aerowalk* — Mattias "Preacher" Konradsson
+  - *Ultrav* — Adriano "Escher" Lorenzini
+  - *ztndm6* — Sten "ztn" Uusvali. Copyright (c) 1998 Sten Uusvali; may be distributed electronically
+    only free of charge and unmodified, with its text file included unmodified.
+  - *povdmm4* — povo-hat
+  - *Skull* — author unknown
+- **Vispatches** (`vispatches.pk3`) — community visibility patches for the id1 maps; author not
+  recorded in the pack.
+- **Particle sheet** (`particles/fteparticlefont.png` in `qhd_particles.pk3`) — derived from Xonotic's
+  particle sheet, copyright Team Xonotic and its contributors, under the GNU General Public License
+  version 3 or later; the flare and bubble tiles are our own. The pack includes its credits file and
+  the GPL-3 text.
