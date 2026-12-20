@@ -47,7 +47,7 @@ Particles Options).
 |---|---|
 | `qhd_textures.pk3` | High-resolution remakes of Quake's map textures. |
 | `qhd_normals.pk3` | Normal and gloss maps for those textures, for per-pixel lighting. |
-| `qhd_models.pk3` | Redesigned high-resolution skins for the player, monsters, weapons and items. |
+| `qhd_models.pk3` | Redesigned high-resolution skins for the player, monsters, weapons and items. They were designed for the original models in the original Quake (from the version 1.06 paks), not the 25th-anniversary remaster's models, so they won't line up on other models. |
 | `qhd_particles.pk3` | **Modern FPS**, a particle style: modern explosions, impacts, smoke and lightning, with dark Quake 3-style wall marks and blood matched to the gibs. |
 | `qhd_entities.pk3` | Entity files for the id1 maps, based on the Quake 25th-anniversary remaster, including its volumetric fog. It also has entity and lighting (`.lit`) files for the remaster's extra maps (*The Edge*, *Acrophobia*, *Base 32*, *Death 32*); those maps aren't included, and the files only apply if you have them. |
 
