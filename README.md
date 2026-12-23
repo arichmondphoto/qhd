@@ -68,6 +68,7 @@ under Credits below.
 | `qrp_hud_menus.pk3` | High-resolution HUD, menu and console-font graphics from the Quake Revitalization Project. |
 | `vispatches.pk3` | Visibility data for the id1 maps, so water surfaces can be drawn transparent. |
 | `dm_maps.pk3` | Five classic community deathmatch maps. |
+| `quake_sound_bulb.pk3` | Higher quality versions of Quake's original sounds, by DeevDaRabbit. |
 
 ## Licence for our packs
 
@@ -95,6 +96,9 @@ id Software, Bethesda or Nightdive Studios.
   - *Skull* — author unknown
 - **Vispatches** (`vispatches.pk3`) — community visibility patches for the id1 maps; author not
   recorded in the pack.
+- **Quake Sound Bulb** (`quake_sound_bulb.pk3`), by DeevDaRabbit —
+  higher quality versions of Quake's sounds, from [Slipseer](https://www.slipseer.com/index.php?resources/quake-sound-bulb-higher-quality-audio-for-quake-1.110/).
+  Two sounds (`doors/doormv1.wav` and `plats/medplat1.wav`) had their loops repaired for QHD.
 - **Particle sheet** (`particles/fteparticlefont.png` in `qhd_particles.pk3`) — derived from Xonotic's
   particle sheet, copyright Team Xonotic and its contributors, under the GNU General Public License
   version 3 or later; the flare and bubble tiles are our own. The pack includes its credits file and
