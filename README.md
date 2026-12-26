@@ -25,7 +25,7 @@ Our FTEQW build lists these packs in its Updates menu and downloads them for you
    installing. Selecting it again unmarks it. **QHD Normal Maps** also marks **QHD Textures**, which it
    needs.
 4. Choose **Apply**, check the list of changes, and confirm. The packs download into your `id1` folder;
-   `qhd_textures` and `qhd_normals` are large (about 375 MB and 760 MB), so they take a while.
+   `qhd_textures` and `qhd_normals` are large (about 410 MB and 760 MB), so they take a while.
 
 The mission packs are in the **QHD** group too. *Scourge of Armagon* and *Dissolution of Eternity* also download their
 status bar graphics, into the mission pack's own folder. Older builds of our FTEQW list those as separate HUD entries.
