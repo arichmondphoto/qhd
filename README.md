@@ -89,7 +89,7 @@ under Credits below.
 |---|---|
 | `qrp_hud_menus.pk3` | High-resolution HUD, menu and console-font graphics from the Quake Revitalization Project. |
 | `vispatches.pk3` | Visibility data for the id1 maps, so water surfaces can be drawn transparent. |
-| `dm_maps.pk3` | Five classic community deathmatch maps. We added high-resolution versions of the mission pack textures that some of them use. |
+| `dm_maps.pk3` | Five classic community deathmatch maps. We added high-resolution versions of the textures they don't share with Quake. |
 | `quake_sound_bulb.pk3` | Higher quality versions of Quake's original sounds, by DeevDaRabbit. |
 
 ## Licence for our packs
