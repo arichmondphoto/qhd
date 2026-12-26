@@ -4,7 +4,8 @@ Faithful high-definition packs for Quake, made for our FTEQW fork:
 **https://github.com/arichmondphoto/fteqw**
 
 The packs are attached to this repository's Releases. They need the original Quake game data
-(`id1/pak0.pak` and `pak1.pak`), which is not included.
+(`id1/pak0.pak` and `pak1.pak`), which is not included. There are also packs for three mission packs: *Scourge of
+Armagon*, *Dissolution of Eternity* and *Dimension of the Past*. Those need the mission pack's own game data too.
 
 <img width="1280" height="802" alt="qhd-before-after-1280" src="https://github.com/user-attachments/assets/6f1a9edd-8763-421c-87a2-35bc1468e893" />
 
@@ -24,7 +25,10 @@ Our FTEQW build lists these packs in its Updates menu and downloads them for you
    installing. Selecting it again unmarks it. **QHD Normal Maps** also marks **QHD Textures**, which it
    needs.
 4. Choose **Apply**, check the list of changes, and confirm. The packs download into your `id1` folder;
-   `qhd_textures` and `qhd_normals` are large (about 360 MB and 750 MB), so they take a while.
+   `qhd_textures` and `qhd_normals` are large (about 375 MB and 760 MB), so they take a while.
+
+The mission packs are in the **QHD** group too. *Scourge of Armagon* and *Dissolution of Eternity* also download their
+status bar graphics, into the mission pack's own folder. Older builds of our FTEQW list those as separate HUD entries.
 
 When a new release comes out, open **Updates** and choose **Mark Updates**, then **Apply**. To remove a pack,
 select it again in the menu and apply.
@@ -32,7 +36,10 @@ select it again in the menu and apply.
 ### By hand
 
 Download the `.pk3` files from this repository's Releases and put them in your Quake `id1` folder, next to
-`pak0.pak` and `pak1.pak`.
+`pak0.pak` and `pak1.pak`. Two of them go somewhere else:
+
+- `qhd_hipnotic_hud.pk3` goes in your `hipnotic` folder.
+- `qhd_rogue_hud.pk3` goes in your `rogue` folder.
 
 ### Then
 
@@ -51,6 +58,21 @@ Particles Options).
 | `qhd_particles.pk3` | **Modern FPS**, a particle style: modern explosions, impacts, smoke and lightning, with dark Quake 3-style wall marks and blood matched to the gibs. |
 | `qhd_entities.pk3` | Entity files for the id1 maps, based on the Quake 25th-anniversary remaster, including its volumetric fog. It also has entity and lighting (`.lit`) files for the remaster's extra maps (*The Edge*, *Acrophobia*, *Base 32*, *Death 32*); those maps aren't included, and the files only apply if you have them. The five maps in `dm_maps.pk3` get fog too. |
 
+#### Mission packs
+
+Each one covers what's new in that mission pack. The mission packs also use many of the original game's textures and
+models, so install `qhd_textures.pk3`, `qhd_normals.pk3` and `qhd_models.pk3` as well.
+
+| Pack | Mission pack | Size | What it is |
+|---|---|---|---|
+| `qhd_hipnotic.pk3` | Scourge of Armagon | 390 MB | Textures and model skins, with normal and gloss maps. |
+| `qhd_hipnotic_hud.pk3` | Scourge of Armagon | 11 MB | Status bar and console graphics. Goes in `hipnotic`. |
+| `qhd_rogue.pk3` | Dissolution of Eternity | 625 MB | Textures and model skins, with normal and gloss maps. |
+| `qhd_rogue_hud.pk3` | Dissolution of Eternity | 21 MB | Status bar and console graphics, and its extra skins for the original game's monsters. Goes in `rogue`. |
+| `qhd_dopa.pk3` | Dimension of the Past | 155 MB | Textures, with normal and gloss maps. It has no new models or status bar graphics. |
+
+The status bar graphics are made to match the ones in `qrp_hud_menus.pk3`.
+
 #### How they were made
 
 The textures and skins were remade with AI image models from the originals, then finished and checked
@@ -67,15 +89,16 @@ under Credits below.
 |---|---|
 | `qrp_hud_menus.pk3` | High-resolution HUD, menu and console-font graphics from the Quake Revitalization Project. |
 | `vispatches.pk3` | Visibility data for the id1 maps, so water surfaces can be drawn transparent. |
-| `dm_maps.pk3` | Five classic community deathmatch maps. |
+| `dm_maps.pk3` | Five classic community deathmatch maps. We added high-resolution versions of the mission pack textures that some of them use. |
 | `quake_sound_bulb.pk3` | Higher quality versions of Quake's original sounds, by DeevDaRabbit. |
 
 ## Licence for our packs
 
-`qhd_textures.pk3`, `qhd_normals.pk3`, `qhd_models.pk3`, `qhd_particles.pk3` and `qhd_entities.pk3` are
-licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
-you may share and adapt them for any purpose, as long as you give credit. The exception is the particle sheet
-inside `qhd_particles.pk3`, which is GPL-3.0-or-later (see below). The packs from others keep their own terms.
+`qhd_textures.pk3`, `qhd_normals.pk3`, `qhd_models.pk3`, `qhd_particles.pk3`, `qhd_entities.pk3`, the mission packs
+and the textures we added to `dm_maps.pk3` are licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+you may share and adapt them for any purpose, as long as you give credit. There are two exceptions (see below): the
+particle sheet inside `qhd_particles.pk3`, which is GPL-3.0-or-later, and the parts of the two mission pack HUD files
+that come from the Quake Revitalization Project. The packs from others keep their own terms.
 
 ## Credits and licences
 
@@ -86,8 +109,9 @@ id Software, Bethesda or Nightdive Studios.
   HUD, menu and font graphics in `qrp_hud_menus.pk3`, from QRP's item textures v0.73 (2010): textures by
   Moon[Drunk], HUD faces by PrimeviL. QRP's readme is included in the pack. The QRP textures are copyright
   their respective authors and, collectively, the project, and are free to use in any project on the
-  condition that it credits the Quake Revitalization Project and its URL.
-- **Deathmatch maps** (`dm_maps.pk3`), each with its author's readme included unmodified:
+  condition that it credits the Quake Revitalization Project and its URL. `qhd_hipnotic_hud.pk3` and
+  `qhd_rogue_hud.pk3` are partly made from these graphics.
+- **Deathmatch maps** (`dm_maps.pk3`), with the authors' readmes included where we have them. The maps and readmes are unmodified:
   - *Aerowalk* — Mattias "Preacher" Konradsson
   - *Ultrav* — Adriano "Escher" Lorenzini
   - *ztndm6* — Sten "ztn" Uusvali. Copyright (c) 1998 Sten Uusvali; may be distributed electronically
